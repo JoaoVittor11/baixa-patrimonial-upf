@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ficha de Avaliação de Bem Patrimoniado</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Estilo adicional para o rodapé */
+        .footer {
+            text-align: center;
+            margin-top: 20px;
+            padding-top: 15px;
+            border-top: 1px solid #ccc;
+            font-size: 0.9em;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>FICHA DE AVALIAÇÃO DE BEM PATRIMONIADO</h1>
+        </header>
+
+        <form id="evaluationForm">
+            <fieldset>
+                <legend>Dados do Avaliador e do Bem</legend>
+                <div class="row">
+                    <div class="form-group"><label for="avaliador">AVALIADOR:</label><input type="text" id="avaliador"></div>
+                    <div class="form-group"><label for="matricula">Matrícula:</label><input type="text" id="matricula"></div>
+                    <div class="form-group"><label for="funcao">Função:</label><input type="text" id="funcao" value="Assistente de TI"></div>
+                </div>
+                <div class="row">
+                    <div class="form-group"><label for="data">Data:</label><input type="date" id="data"></div>
+                    <div class="form-group"><label for="patrimonio">Número Patrimônio:</label><input type="text" id="patrimonio"></div>
+                    <div class="form-group"><label for="dataAquisicao">Data de Aquisição:</label><input type="date" id="dataAquisicao"></div>
+                </div>
+                 <div class="row">
+                    <div class="form-group full-width"><label for="descricao">Descrição do bem:</label><input type="text" id="descricao"></div>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Fotos do Equipamento</legend>
+                <button type="button" id="cameraBtn" class="secondary-button">Acessar Câmera / Adicionar Foto</button>
+                <input type="file" id="fileInput" accept="image/*" capture="environment" multiple>
+                <div id="image-preview" class="image-preview"></div>
+            </fieldset>
+            
+            <fieldset>
+                <legend>Parecer do Setor de Patrimônio</legend>
+                <div class="form-group checkbox-group">
+                    <input type="radio" name="parecerPatrimonio"> Consertar
+                    <input type="radio" name="parecerPatrimonio"> Baixar/Descartar
+                    <input type="radio" name="parecerPatrimonio"> Remanejar
+                    <input type="radio" name="parecerPatrimonio"> Devolve processo para revisão
+                </div>
+                <div class="form-group">
+                    <label>Observações:</label>
+                    <textarea></textarea>
+                </div>
+            </fieldset>
+
+            <div class="signatures">
+                <div class="signature-box">
+                    <p>________________________________</p>
+                    <p>Avaliador</p>
+                </div>
+                <div class="signature-box">
+                    <p>________________________________</p>
+                    <p>Supervisor</p>
+                </div>
+            </div>
+
+            <button type="button" onclick="window.print()" class="primary-button">Imprimir Formulário</button>
+        </form>
+        
+        <footer class="footer">
+            <p>Desenvolvido por João Vittor de Oliveira</p>
+        </footer>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
